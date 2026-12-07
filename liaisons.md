@@ -55,6 +55,12 @@ Liaisons serve as points of contact and coordination between communities. They h
     <td>Maintainers</td>
   </tr>
   <tr>
+    <td>AgentOS</td>
+    <td><a href="https://discord.gg/NyTdGYdKt">discord</a></td>
+    <td><a href="https://github.com/dongjiang1989">dongjiang1989</a></td>
+    <td>Maintainers</td>
+  </tr>
+  <tr>
     <td>_(to be filled)_</td>
     <td></td>
     <td></td>
