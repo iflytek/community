@@ -55,6 +55,12 @@ Liaisons serve as points of contact and coordination between communities. They h
     <td>Maintainers</td>
   </tr>
   <tr>
+    <td>redash-mcp-pilot</td>
+    <td><a href="https://discord.gg/NyTdGYdKt">discord</a></td>
+    <td><a href="https://github.com/Hui-of-limin">Hui-of-limin</a></td>
+    <td>Maintainers</td>
+  </tr>
+  <tr>
     <td>_(to be filled)_</td>
     <td></td>
     <td></td>
